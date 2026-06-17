@@ -1,0 +1,19 @@
+# Local Environment Configurations
+.env
+
+# Virtual Environment
+venv/
+ENV/
+
+# Python Cache and Temporary Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Application Generated Media Files
+*.mp3
+
+# Operating System Files
+.DS_Store
+Thumbs.db
